@@ -1,0 +1,13 @@
+{
+  "name": "lead-gen-lead-triage",
+  "displayName": "Lead Gen: Triage Prospect Replies",
+  "version": "1.0.0",
+  "description": "When a prospect replies, stop their sequence, sort the reply and draft the next step for approval.",
+  "author": {
+    "name": "Arcem Digital Solutions"
+  },
+  "license": "MIT",
+  "keywords": [
+    "skills"
+  ]
+}

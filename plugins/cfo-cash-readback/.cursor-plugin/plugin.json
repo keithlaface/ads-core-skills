@@ -1,0 +1,13 @@
+{
+  "name": "cfo-cash-readback",
+  "displayName": "Monthly Cash Position Readback",
+  "version": "1.0.0",
+  "description": "Answer where the money stands with a monthly cash readback, and flag anything that looks wrong in the books.",
+  "author": {
+    "name": "Arcem Digital Solutions"
+  },
+  "license": "MIT",
+  "keywords": [
+    "skills"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "decision-run-one-question-at-a-time",
+  "displayName": "Decisions: One Question at a Time",
+  "version": "1.0.0",
+  "description": "Walk the owner through pending decisions, approvals and backlog items one question at a time.",
+  "author": {
+    "name": "Arcem Digital Solutions"
+  },
+  "license": "MIT",
+  "keywords": [
+    "skills"
+  ]
+}

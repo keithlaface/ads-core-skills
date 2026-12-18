@@ -1,0 +1,13 @@
+{
+  "name": "subscription-waste-sweep",
+  "displayName": "Subscription Waste Sweep",
+  "version": "1.0.0",
+  "description": "Find unused, duplicate or wasteful subscriptions across personal and business accounts.",
+  "author": {
+    "name": "Arcem Digital Solutions"
+  },
+  "license": "MIT",
+  "keywords": [
+    "skills"
+  ]
+}

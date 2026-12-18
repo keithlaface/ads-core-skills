@@ -1,0 +1,13 @@
+{
+  "name": "launch-means-routines-are-running",
+  "displayName": "Launched Means Routines Are Running",
+  "version": "1.0.0",
+  "description": "Only call a project, site or standing goal live once its routines are actually running.",
+  "author": {
+    "name": "Arcem Digital Solutions"
+  },
+  "license": "MIT",
+  "keywords": [
+    "skills"
+  ]
+}

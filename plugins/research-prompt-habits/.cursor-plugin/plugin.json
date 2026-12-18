@@ -1,0 +1,13 @@
+{
+  "name": "research-prompt-habits",
+  "displayName": "Research Prompt Habits",
+  "version": "1.0.0",
+  "description": "Write sharper research briefs and deep-research asks, with scope, sources and output spelled out.",
+  "author": {
+    "name": "Arcem Digital Solutions"
+  },
+  "license": "MIT",
+  "keywords": [
+    "skills"
+  ]
+}

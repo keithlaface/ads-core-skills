@@ -1,0 +1,13 @@
+{
+  "name": "speak-like-a-person",
+  "displayName": "Write and Speak in Plain Language",
+  "version": "1.0.0",
+  "description": "Plain, natural wording for replies, summaries, status updates, drafts and voice calls.",
+  "author": {
+    "name": "Arcem Digital Solutions"
+  },
+  "license": "MIT",
+  "keywords": [
+    "skills"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "phone-approve-sign-ins",
+  "displayName": "Phone-Approved Sign-Ins",
+  "version": "1.0.0",
+  "description": "Handle device-code, OAuth or magic-link sign-ins that a person must approve on their phone.",
+  "author": {
+    "name": "Arcem Digital Solutions"
+  },
+  "license": "MIT",
+  "keywords": [
+    "skills"
+  ]
+}

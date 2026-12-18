@@ -1,0 +1,13 @@
+{
+  "name": "fleet-uptime-and-escalation",
+  "displayName": "Computer Fleet Uptime and Escalation",
+  "version": "1.0.0",
+  "description": "Keep a small fleet of computers up (sleep, reachability, reboots, outages) and decide when to escalate.",
+  "author": {
+    "name": "Arcem Digital Solutions"
+  },
+  "license": "MIT",
+  "keywords": [
+    "skills"
+  ]
+}

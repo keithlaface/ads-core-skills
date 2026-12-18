@@ -1,0 +1,13 @@
+{
+  "name": "lawyer-prep-consulting-and-digital-products",
+  "displayName": "Attorney Prep: Consulting and Digital Products",
+  "version": "1.0.0",
+  "description": "Prepare questions for an attorney before launching, pricing or selling consulting services or digital products, or sending client terms.",
+  "author": {
+    "name": "Arcem Digital Solutions"
+  },
+  "license": "MIT",
+  "keywords": [
+    "skills"
+  ]
+}

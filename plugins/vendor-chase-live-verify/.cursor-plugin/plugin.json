@@ -1,0 +1,13 @@
+{
+  "name": "vendor-chase-live-verify",
+  "displayName": "Vendor Chase: Live-Check First",
+  "version": "1.0.0",
+  "description": "Live-check a vendor's record before drafting or sending a chase that claims their record is wrong.",
+  "author": {
+    "name": "Arcem Digital Solutions"
+  },
+  "license": "MIT",
+  "keywords": [
+    "skills"
+  ]
+}

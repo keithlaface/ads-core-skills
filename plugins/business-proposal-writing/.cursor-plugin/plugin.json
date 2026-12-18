@@ -1,0 +1,13 @@
+{
+  "name": "business-proposal-writing",
+  "displayName": "Business Proposal Writing",
+  "version": "1.0.0",
+  "description": "Turn a new business idea, product or service into one vetted proposal for the owner to decide on.",
+  "author": {
+    "name": "Arcem Digital Solutions"
+  },
+  "license": "MIT",
+  "keywords": [
+    "skills"
+  ]
+}

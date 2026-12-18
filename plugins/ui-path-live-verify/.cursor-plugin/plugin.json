@@ -1,0 +1,13 @@
+{
+  "name": "ui-path-live-verify",
+  "displayName": "Verify Click-Paths Before Sharing Them",
+  "version": "1.0.0",
+  "description": "Check a product's click-path or \"paste here\" instruction live before giving it to the owner or team.",
+  "author": {
+    "name": "Arcem Digital Solutions"
+  },
+  "license": "MIT",
+  "keywords": [
+    "skills"
+  ]
+}

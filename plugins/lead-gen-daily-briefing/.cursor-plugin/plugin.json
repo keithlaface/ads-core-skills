@@ -1,0 +1,13 @@
+{
+  "name": "lead-gen-daily-briefing",
+  "displayName": "Lead Gen: Daily Briefing",
+  "version": "1.0.0",
+  "description": "Morning lead-gen update: yesterday's drafts, batches awaiting approval, replies and bounces, checked live.",
+  "author": {
+    "name": "Arcem Digital Solutions"
+  },
+  "license": "MIT",
+  "keywords": [
+    "skills"
+  ]
+}

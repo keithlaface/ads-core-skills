@@ -1,0 +1,13 @@
+{
+  "name": "no-surprise-mac-pop-ups",
+  "displayName": "No Surprise Pop-Ups on the Mac",
+  "version": "1.0.0",
+  "description": "Run commands, background jobs and routines on the owner's Mac without surprise dialogs or windows.",
+  "author": {
+    "name": "Arcem Digital Solutions"
+  },
+  "license": "MIT",
+  "keywords": [
+    "skills"
+  ]
+}

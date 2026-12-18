@@ -1,0 +1,13 @@
+{
+  "name": "verify-before-you-ask-the-owner",
+  "displayName": "Verify Before Asking the Owner to Act",
+  "version": "1.0.0",
+  "description": "Confirm an action (code, sign-in approval, click, account switch) is really needed before asking the owner to do it.",
+  "author": {
+    "name": "Arcem Digital Solutions"
+  },
+  "license": "MIT",
+  "keywords": [
+    "skills"
+  ]
+}

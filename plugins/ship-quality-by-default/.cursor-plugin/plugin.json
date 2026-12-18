@@ -1,0 +1,13 @@
+{
+  "name": "ship-quality-by-default",
+  "displayName": "Ship-Quality Builds by Default",
+  "version": "1.0.0",
+  "description": "Quality bar for any app, game, website, UI or tool build, and for briefs written for a coding agent.",
+  "author": {
+    "name": "Arcem Digital Solutions"
+  },
+  "license": "MIT",
+  "keywords": [
+    "skills"
+  ]
+}

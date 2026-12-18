@@ -1,0 +1,13 @@
+{
+  "name": "lead-gen-draft-outreach",
+  "displayName": "Lead Gen: Outreach Approval Batches",
+  "version": "1.0.0",
+  "description": "Turn a researched segment into one approval batch with recipient, source, why-now line and draft per contact.",
+  "author": {
+    "name": "Arcem Digital Solutions"
+  },
+  "license": "MIT",
+  "keywords": [
+    "skills"
+  ]
+}

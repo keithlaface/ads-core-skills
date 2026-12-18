@@ -1,0 +1,13 @@
+{
+  "name": "lead-gen-prospecting",
+  "displayName": "Lead Gen: Build a Prospect List",
+  "version": "1.0.0",
+  "description": "Build a prospect list of small organizations that fit the ideal customer, from public sources.",
+  "author": {
+    "name": "Arcem Digital Solutions"
+  },
+  "license": "MIT",
+  "keywords": [
+    "skills"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "seal-then-recommend-unlocks",
+  "displayName": "Recommend a Next Step for Every Open Item",
+  "version": "1.0.0",
+  "description": "When finishing an analysis or listing open items, attach a draft recommendation to each one.",
+  "author": {
+    "name": "Arcem Digital Solutions"
+  },
+  "license": "MIT",
+  "keywords": [
+    "skills"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "lead-gen-account-tiering",
+  "displayName": "Lead Gen: Tier Prospects A/B/C/D",
+  "version": "1.0.0",
+  "description": "Score a prospect list into A/B/C/D tiers so warm, unworked accounts come first.",
+  "author": {
+    "name": "Arcem Digital Solutions"
+  },
+  "license": "MIT",
+  "keywords": [
+    "skills"
+  ]
+}

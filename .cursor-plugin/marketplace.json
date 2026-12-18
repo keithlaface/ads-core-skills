@@ -5,30 +5,170 @@
     "name": "Arcem Digital Solutions"
   },
   "metadata": {
-    "description": "Client-safe Grok Bot skills from Arcem Digital Solutions, grouped into four plugins",
-    "version": "1.0.0",
+    "description": "32 client-safe Grok Bot skills from Arcem Digital Solutions, each published as its own plugin so a team can turn individual skills on or off",
+    "version": "1.1.0",
     "pluginRoot": "plugins"
   },
   "plugins": [
     {
-      "name": "ads-core-habits",
-      "source": "ads-core-habits",
-      "description": "12 skills: ADS Core Habits"
+      "name": "research-prompt-habits",
+      "source": "research-prompt-habits",
+      "description": "Write sharper research briefs and deep-research asks, with scope, sources and output spelled out."
     },
     {
-      "name": "ads-business-writing",
-      "source": "ads-business-writing",
-      "description": "10 skills: ADS Business & Writing"
+      "name": "fact-check-before-you-answer",
+      "source": "fact-check-before-you-answer",
+      "description": "Check facts, laws, numbers, dates and prices before stating them in chat or on a call."
     },
     {
-      "name": "ads-lead-gen",
-      "source": "ads-lead-gen",
-      "description": "7 skills: ADS Lead Gen"
+      "name": "prove-it-live-before-you-act",
+      "source": "prove-it-live-before-you-act",
+      "description": "Live-check outside-world facts before drafting, sending, chasing, escalating or alerting the owner."
     },
     {
-      "name": "ads-it-machines",
-      "source": "ads-it-machines",
-      "description": "3 skills: ADS IT & Machines"
+      "name": "verify-before-you-ask-the-owner",
+      "source": "verify-before-you-ask-the-owner",
+      "description": "Confirm an action (code, sign-in approval, click, account switch) is really needed before asking the owner to do it."
+    },
+    {
+      "name": "ui-path-live-verify",
+      "source": "ui-path-live-verify",
+      "description": "Check a product's click-path or \"paste here\" instruction live before giving it to the owner or team."
+    },
+    {
+      "name": "speak-like-a-person",
+      "source": "speak-like-a-person",
+      "description": "Plain, natural wording for replies, summaries, status updates, drafts and voice calls."
+    },
+    {
+      "name": "hand-off-and-parallelize",
+      "source": "hand-off-and-parallelize",
+      "description": "Move long work to background helpers so the bot you are talking to stays responsive."
+    },
+    {
+      "name": "minimize-credits",
+      "source": "minimize-credits",
+      "description": "Keep credit use low when routing work, messaging bots, running browser work or setting up routines."
+    },
+    {
+      "name": "decision-run-one-question-at-a-time",
+      "source": "decision-run-one-question-at-a-time",
+      "description": "Walk the owner through pending decisions, approvals and backlog items one question at a time."
+    },
+    {
+      "name": "reply-sent-check",
+      "source": "reply-sent-check",
+      "description": "Before surfacing an email reply item, check whether the reply already went out."
+    },
+    {
+      "name": "grill-me",
+      "source": "grill-me",
+      "description": "When the owner asks to be grilled, poke holes in their idea and stress-test it."
+    },
+    {
+      "name": "launch-means-routines-are-running",
+      "source": "launch-means-routines-are-running",
+      "description": "Only call a project, site or standing goal live once its routines are actually running."
+    },
+    {
+      "name": "business-proposal-writing",
+      "source": "business-proposal-writing",
+      "description": "Turn a new business idea, product or service into one vetted proposal for the owner to decide on."
+    },
+    {
+      "name": "lawyer-prep-consulting-and-digital-products",
+      "source": "lawyer-prep-consulting-and-digital-products",
+      "description": "Prepare questions for an attorney before launching, pricing or selling consulting services or digital products, or sending client terms."
+    },
+    {
+      "name": "lawyer-prep-real-estate",
+      "source": "lawyer-prep-real-estate",
+      "description": "Prepare questions for an attorney on real estate work: rentals, deals, financing, renovations, entities and insurance."
+    },
+    {
+      "name": "cfo-cash-readback",
+      "source": "cfo-cash-readback",
+      "description": "Answer where the money stands with a monthly cash readback, and flag anything that looks wrong in the books."
+    },
+    {
+      "name": "subscription-waste-sweep",
+      "source": "subscription-waste-sweep",
+      "description": "Find unused, duplicate or wasteful subscriptions across personal and business accounts."
+    },
+    {
+      "name": "vendor-chase-live-verify",
+      "source": "vendor-chase-live-verify",
+      "description": "Live-check a vendor's record before drafting or sending a chase that claims their record is wrong."
+    },
+    {
+      "name": "ai-tech-adopt-or-skip",
+      "source": "ai-tech-adopt-or-skip",
+      "description": "Decide whether to adopt, wait on or skip a tool or AI tip, and sort a feed of takes into keep, watch or ignore."
+    },
+    {
+      "name": "ship-quality-by-default",
+      "source": "ship-quality-by-default",
+      "description": "Quality bar for any app, game, website, UI or tool build, and for briefs written for a coding agent."
+    },
+    {
+      "name": "coding-verify-before-done",
+      "source": "coding-verify-before-done",
+      "description": "Prove a feature, bugfix, UI, CLI or service change works by running it before calling it done."
+    },
+    {
+      "name": "seal-then-recommend-unlocks",
+      "source": "seal-then-recommend-unlocks",
+      "description": "When finishing an analysis or listing open items, attach a draft recommendation to each one."
+    },
+    {
+      "name": "lead-gen-prospecting",
+      "source": "lead-gen-prospecting",
+      "description": "Build a prospect list of small organizations that fit the ideal customer, from public sources."
+    },
+    {
+      "name": "lead-gen-account-tiering",
+      "source": "lead-gen-account-tiering",
+      "description": "Score a prospect list into A/B/C/D tiers so warm, unworked accounts come first."
+    },
+    {
+      "name": "lead-gen-account-research",
+      "source": "lead-gen-account-research",
+      "description": "Gather a few sourced facts and a why-now line for an account before drafting outreach."
+    },
+    {
+      "name": "lead-gen-cold-email",
+      "source": "lead-gen-cold-email",
+      "description": "Write short, plain-text first-touch and follow-up cold emails with one soft ask; drafts only until approved."
+    },
+    {
+      "name": "lead-gen-draft-outreach",
+      "source": "lead-gen-draft-outreach",
+      "description": "Turn a researched segment into one approval batch with recipient, source, why-now line and draft per contact."
+    },
+    {
+      "name": "lead-gen-lead-triage",
+      "source": "lead-gen-lead-triage",
+      "description": "When a prospect replies, stop their sequence, sort the reply and draft the next step for approval."
+    },
+    {
+      "name": "lead-gen-daily-briefing",
+      "source": "lead-gen-daily-briefing",
+      "description": "Morning lead-gen update: yesterday's drafts, batches awaiting approval, replies and bounces, checked live."
+    },
+    {
+      "name": "no-surprise-mac-pop-ups",
+      "source": "no-surprise-mac-pop-ups",
+      "description": "Run commands, background jobs and routines on the owner's Mac without surprise dialogs or windows."
+    },
+    {
+      "name": "phone-approve-sign-ins",
+      "source": "phone-approve-sign-ins",
+      "description": "Handle device-code, OAuth or magic-link sign-ins that a person must approve on their phone."
+    },
+    {
+      "name": "fleet-uptime-and-escalation",
+      "source": "fleet-uptime-and-escalation",
+      "description": "Keep a small fleet of computers up (sleep, reachability, reboots, outages) and decide when to escalate."
     }
   ]
 }

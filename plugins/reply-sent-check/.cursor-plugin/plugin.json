@@ -1,0 +1,13 @@
+{
+  "name": "reply-sent-check",
+  "displayName": "Check Whether an Email Reply Was Already Sent",
+  "version": "1.0.0",
+  "description": "Before surfacing an email reply item, check whether the reply already went out.",
+  "author": {
+    "name": "Arcem Digital Solutions"
+  },
+  "license": "MIT",
+  "keywords": [
+    "skills"
+  ]
+}

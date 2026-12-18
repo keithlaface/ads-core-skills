@@ -1,0 +1,13 @@
+{
+  "name": "lawyer-prep-real-estate",
+  "displayName": "Attorney Prep: Real Estate",
+  "version": "1.0.0",
+  "description": "Prepare questions for an attorney on real estate work: rentals, deals, financing, renovations, entities and insurance.",
+  "author": {
+    "name": "Arcem Digital Solutions"
+  },
+  "license": "MIT",
+  "keywords": [
+    "skills"
+  ]
+}

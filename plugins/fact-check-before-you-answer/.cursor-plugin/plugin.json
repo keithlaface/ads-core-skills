@@ -1,0 +1,13 @@
+{
+  "name": "fact-check-before-you-answer",
+  "displayName": "Fact-Check Before You Answer",
+  "version": "1.0.0",
+  "description": "Check facts, laws, numbers, dates and prices before stating them in chat or on a call.",
+  "author": {
+    "name": "Arcem Digital Solutions"
+  },
+  "license": "MIT",
+  "keywords": [
+    "skills"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "prove-it-live-before-you-act",
+  "displayName": "Prove It Live Before You Act",
+  "version": "1.0.0",
+  "description": "Live-check outside-world facts before drafting, sending, chasing, escalating or alerting the owner.",
+  "author": {
+    "name": "Arcem Digital Solutions"
+  },
+  "license": "MIT",
+  "keywords": [
+    "skills"
+  ]
+}

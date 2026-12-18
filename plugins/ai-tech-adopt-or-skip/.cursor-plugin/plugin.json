@@ -1,0 +1,13 @@
+{
+  "name": "ai-tech-adopt-or-skip",
+  "displayName": "New Tools and AI Advice: Adopt or Skip",
+  "version": "1.0.0",
+  "description": "Decide whether to adopt, wait on or skip a tool or AI tip, and sort a feed of takes into keep, watch or ignore.",
+  "author": {
+    "name": "Arcem Digital Solutions"
+  },
+  "license": "MIT",
+  "keywords": [
+    "skills"
+  ]
+}

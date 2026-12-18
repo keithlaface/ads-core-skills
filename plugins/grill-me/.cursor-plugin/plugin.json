@@ -1,0 +1,13 @@
+{
+  "name": "grill-me",
+  "displayName": "Grill Me: Stress-Test an Idea",
+  "version": "1.0.0",
+  "description": "When the owner asks to be grilled, poke holes in their idea and stress-test it.",
+  "author": {
+    "name": "Arcem Digital Solutions"
+  },
+  "license": "MIT",
+  "keywords": [
+    "skills"
+  ]
+}

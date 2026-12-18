@@ -1,0 +1,13 @@
+{
+  "name": "coding-verify-before-done",
+  "displayName": "Coding: Verify the Change Works Before Done",
+  "version": "1.0.0",
+  "description": "Prove a feature, bugfix, UI, CLI or service change works by running it before calling it done.",
+  "author": {
+    "name": "Arcem Digital Solutions"
+  },
+  "license": "MIT",
+  "keywords": [
+    "skills"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "lead-gen-cold-email",
+  "displayName": "Lead Gen: Cold Email",
+  "version": "1.0.0",
+  "description": "Write short, plain-text first-touch and follow-up cold emails with one soft ask; drafts only until approved.",
+  "author": {
+    "name": "Arcem Digital Solutions"
+  },
+  "license": "MIT",
+  "keywords": [
+    "skills"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "minimize-credits",
+  "displayName": "Save Credits on Routing and Routines",
+  "version": "1.0.0",
+  "description": "Keep credit use low when routing work, messaging bots, running browser work or setting up routines.",
+  "author": {
+    "name": "Arcem Digital Solutions"
+  },
+  "license": "MIT",
+  "keywords": [
+    "skills"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "hand-off-and-parallelize",
+  "displayName": "Hand Off Work and Run It in Parallel",
+  "version": "1.0.0",
+  "description": "Move long work to background helpers so the bot you are talking to stays responsive.",
+  "author": {
+    "name": "Arcem Digital Solutions"
+  },
+  "license": "MIT",
+  "keywords": [
+    "skills"
+  ]
+}

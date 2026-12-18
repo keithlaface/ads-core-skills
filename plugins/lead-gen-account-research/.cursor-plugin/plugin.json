@@ -1,0 +1,13 @@
+{
+  "name": "lead-gen-account-research",
+  "displayName": "Lead Gen: Account Research",
+  "version": "1.0.0",
+  "description": "Gather a few sourced facts and a why-now line for an account before drafting outreach.",
+  "author": {
+    "name": "Arcem Digital Solutions"
+  },
+  "license": "MIT",
+  "keywords": [
+    "skills"
+  ]
+}
