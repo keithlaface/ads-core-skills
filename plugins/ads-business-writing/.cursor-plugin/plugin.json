@@ -1,0 +1,16 @@
+{
+  "name": "ads-business-writing",
+  "displayName": "ADS Business & Writing",
+  "version": "1.0.0",
+  "description": "Business work: proposals, attorney-prep question lists (consulting and digital products, real estate), cash readbacks, subscription waste sweeps, vendor chases, tool adopt-or-skip calls, ship-quality builds, coding verification, and recommendations for open items.",
+  "author": {
+    "name": "Arcem Digital Solutions"
+  },
+  "license": "MIT",
+  "keywords": [
+    "skills",
+    "business",
+    "writing",
+    "finance"
+  ]
+}

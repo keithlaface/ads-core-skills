@@ -1,0 +1,16 @@
+{
+  "name": "ads-it-machines",
+  "displayName": "ADS IT & Machines",
+  "version": "1.0.0",
+  "description": "Keeping computers healthy without bothering people: no surprise Mac pop-ups, phone-approve sign-ins, and machine uptime and escalation.",
+  "author": {
+    "name": "Arcem Digital Solutions"
+  },
+  "license": "MIT",
+  "keywords": [
+    "skills",
+    "it",
+    "mac",
+    "sign-in"
+  ]
+}

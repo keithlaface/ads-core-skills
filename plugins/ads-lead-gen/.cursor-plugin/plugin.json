@@ -1,0 +1,16 @@
+{
+  "name": "ads-lead-gen",
+  "displayName": "ADS Lead Gen",
+  "version": "1.0.0",
+  "description": "B2B outreach, draft-only until the owner approves: prospecting, account tiering, account research, cold email, outreach batches, lead triage, and the daily briefing.",
+  "author": {
+    "name": "Arcem Digital Solutions"
+  },
+  "license": "MIT",
+  "keywords": [
+    "skills",
+    "lead-gen",
+    "outreach",
+    "sales"
+  ]
+}

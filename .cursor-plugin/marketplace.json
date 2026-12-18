@@ -1,0 +1,34 @@
+{
+  "name": "ads-core-skills",
+  "displayName": "ADS Core Skills",
+  "owner": {
+    "name": "Arcem Digital Solutions"
+  },
+  "metadata": {
+    "description": "Client-safe Grok Bot skills from Arcem Digital Solutions, grouped into four plugins",
+    "version": "1.0.0",
+    "pluginRoot": "plugins"
+  },
+  "plugins": [
+    {
+      "name": "ads-core-habits",
+      "source": "ads-core-habits",
+      "description": "12 skills: ADS Core Habits"
+    },
+    {
+      "name": "ads-business-writing",
+      "source": "ads-business-writing",
+      "description": "10 skills: ADS Business & Writing"
+    },
+    {
+      "name": "ads-lead-gen",
+      "source": "ads-lead-gen",
+      "description": "7 skills: ADS Lead Gen"
+    },
+    {
+      "name": "ads-it-machines",
+      "source": "ads-it-machines",
+      "description": "3 skills: ADS IT & Machines"
+    }
+  ]
+}
