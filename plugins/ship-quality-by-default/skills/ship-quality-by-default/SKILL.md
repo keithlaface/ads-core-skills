@@ -22,6 +22,10 @@ Generic is a failure. Every product gets its own point of view: name, visual the
 1. Decide what it is (iPhone app, Mac app, website, CLI) and pick the matching stack. Don't default to a quick web page when an app was pictured.
 2. Study two or three best-in-class examples of the same kind of product.
 3. Write a short DESIGN.md in the repo (audience, look and feel, color, type, layout, motion, sound, icon directions) and build to it.
+   Build DESIGN.md in two passes (Anthropic `frontend-design`):
+   - **Pass 1, a compact token system.** Color: the core base palette as 4–6 named hex values. Type: the typefaces and their roles. Layout: a layout concept, using one-sentence prose descriptions and ASCII wireframes to ideate and compare, with alignment guidance. Principles: what makes this product unique.
+   - **Pass 2, review against the brief before writing code.** If any part of the plan reads like the generic default you would produce for any similar product rather than a choice made for this brief, revise that part and write down what changed and why. Start code only after that review, and build to the revised plan.
+   - This plan feeds the three icon and theme directions above; it doesn't replace them or the person's first checkpoint, where they pick a direction. On Apple platforms the tokens follow the Human Interface Guidelines: system type and materials, semantic colors, dark mode and Dynamic Type, with named hex values for the brand palette.
 4. Check available skills, plugins, MCP tools, and libraries and use the ones that fit (design, verification, testing, assets). Never wait to be told their names.
 
 ## While building
